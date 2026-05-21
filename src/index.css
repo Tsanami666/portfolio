@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #323B4B;
+  --color-accent: #3B82F6;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-[#1A202C] dark:text-slate-100 transition-colors duration-300 font-sans;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-[#323B4B]/70 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-lg;
+  }
+}
